@@ -1,0 +1,27 @@
+===== System Health Report =====
+Date: Wed Apr  1 14:51:04 EDT 2026
+
+[CPU Load]
+ 14:51:04 up  1:29,  1 user,  load average: 0.05, 0.02, 0.00
+
+[Memory Usage]
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       482Mi       7.1Gi       3.5Mi       217Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+[Disk Usage]
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+[Top 5 CPU Processes]
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+missi        917  100  0.0   8280  3968 pts/0    R+   14:51   0:00 ps aux --sort=-%cpu
+missi        912 12.5  0.0   4752  3328 pts/0    S+   14:51   0:00 /bin/bash ./system_health.sh
+root           1  0.0  0.1  21708 12252 ?        Ss   13:22   0:01 /sbin/init
+root         105  0.0  0.0  25268  6016 ?        Ss   13:22   0:01 /usr/lib/systemd/systemd-udevd
+root          55  0.0  0.1  66832 14716 ?        S<s  13:22   0:00 /usr/lib/systemd/systemd-journald
+
+===== Log Summary =====
+INFO lines: 2
+WARNING lines: 1
+ERROR lines: 2
